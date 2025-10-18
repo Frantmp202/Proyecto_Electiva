@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Agencia de Turismo - Reserva</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Viajes & Aventuras</h1>
+    <div class="actions">
+      <button id="cartBtn" class="btn">Carrito (<span id="cartCount">0</span>)</button>
+      <button id="reserveBtn" class="btn primary">Reservación</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <h2>Elige tu destino</h2>
+      <p>Selecciona entre nuestros destinos más populares y agrégalos al carrito.</p>
+    </section>
+
+    <section id="placesGrid" class="grid"></section>
+  </main>
+
+  <!-- Modal para detalles y carrito -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <button id="closeModal" class="close">&times;</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <template id="placeTemplate">
+    <article class="card">
+      <img class="place-img" src="" alt="">
+      <div class="card-body">
+        <h3 class="place-title"></h3>
+        <p class="place-desc"></p>
+        <div class="card-actions">
+          <button class="btn viewBtn">Ver</button>
+          <button class="btn addBtn">Agregar</button>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
